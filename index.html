@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R&amp;C Products | Home — Produtos de Limpeza Casa e Empresa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <p class="topo_texto">Produtos de limpeza</p>
+
+        <a href="index.html" class="logo">
+            <img src="assets/logo_icone.png" alt="Logo da R&amp;C Products">
+        </a>
+
+        <p class="topo_texto topo_texto_direita">Para casa e empresa</p>
+    </header>
+
+    <nav class="menu" aria-label="Navegação principal">
+        <ul class="menu_links">
+            <li><a href="index.html" class="menu_ativo">Home</a></li>
+            <li><a href="produto/produto.html">Produtos</a></li>
+            <li><a href="#sobre-produtos">Informações</a></li>
+        </ul>
+
+        <div class="menu_acoes">
+            <button type="button" class="btn_carrinho" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCarrinho" aria-controls="offcanvasCarrinho">
+                <i class="bi bi-cart3"></i>
+                <span>Carrinho</span>
+                <span class="badge_carrinho" data-carrinho-count>0</span>
+            </button>
+            <div id="area-usuario-menu" class="d-flex align-items-center gap-2">
+                <a href="login/login.html" class="text-decoration-none fw-bold small px-2">Entrar</a>
+                <a href="cadastro/cadastro.html" class="menu_pilula">Cadastrar</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="principal">
+
+        <!-- Banner Principal de Informações sobre os Produtos -->
+        <section class="banner_produtos" aria-label="Banner de informações sobre os produtos">
+            <div id="carouselInfoProdutos" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5500">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselInfoProdutos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Destaque Limpa Pedras"></button>
+                    <button type="button" data-bs-target="#carouselInfoProdutos" data-bs-slide-to="1" aria-label="Linha Pesada e Pós-Obra"></button>
+                    <button type="button" data-bs-target="#carouselInfoProdutos" data-bs-slide-to="2" aria-label="Linha Casa e Empresa 5L"></button>
+                </div>
+
+                <div class="carousel-inner">
+
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="banner_grid">
+                            <div class="banner_conteudo">
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta_escura">Casa &amp; Empresa</li>
+                                    <li class="etiqueta etiqueta_vermelha">Biodegradável</li>
+                                </ul>
+
+                                <h1 class="titulo_gigante">
+                                    <span>Limpeza</span>
+                                    <span class="titulo_recuo">Pesada</span>
+                                    <span class="titulo_cinza_banner">&amp; Brilho</span>
+                                </h1>
+
+                                <p class="banner_resumo">
+                                    Soluções concentradas de alta performance para pisos, pedras, cozinhas e grandes áreas.
+                                    Fórmulas testadas que garantem economia real por litro diluído.
+                                </p>
+
+                                <div class="banner_metricas">
+                                    <div class="metrica_item">
+                                        <strong>Até 50L</strong>
+                                        <span>de rendimento nos galões</span>
+                                    </div>
+                                    <div class="metrica_item">
+                                        <strong>12 Produtos</strong>
+                                        <span>em 5 linhas especializadas</span>
+                                    </div>
+                                    <div class="metrica_item">
+                                        <strong>1L a 5L</strong>
+                                        <span>uso doméstico e comercial</span>
+                                    </div>
+                                </div>
+
+                                <div class="banner_botoes">
+                                    <a href="produto/produto.html" class="botao botao_claro">
+                                        <i class="bi bi-grid"></i> Ver todos os produtos
+                                    </a>
+                                    <a href="produto/detalhes.html?id=limpa-pedras-1l" class="botao_outline_claro">
+                                        Conhecer Super Storm <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="banner_visual">
+                                <div class="banner_card_produto">
+                                    <span class="banner_selinho">Livre de ácidos • Fragrância Bamboo</span>
+                                    <img src="assets/limpa_pedras_destaque.png" alt="Limpa Pedras Super Storm Concentrado 1L">
+                                    <div class="banner_card_rodape">
+                                        <div>
+                                            <small>Destaque</small>
+                                            <strong>Limpa Pedras 1 L</strong>
+                                        </div>
+                                        <span class="banner_preco">R$ 24,90</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="banner_grid">
+                            <div class="banner_conteudo">
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta_escura">Linha Pesada</li>
+                                    <li class="etiqueta etiqueta_vermelha">Pós-Obra &amp; Encardidos</li>
+                                </ul>
+
+                                <h2 class="titulo_gigante">
+                                    <span>Desencarde</span>
+                                    <span class="titulo_recuo">Sem Esforço</span>
+                                    <span class="titulo_cinza_banner">Sanlimp</span>
+                                </h2>
+
+                                <p class="banner_resumo">
+                                    Nossa linha ácida e desincrustante remove limo, respingos de cimento, argamassa e sujeiras
+                                    impregnadas de pisos rústicos, azulejos, rejuntes e calçadas em poucos minutos.
+                                </p>
+
+                                <div class="banner_metricas">
+                                    <div class="metrica_item">
+                                        <strong>3 a 5 min</strong>
+                                        <span>de ação rápida no piso</span>
+                                    </div>
+                                    <div class="metrica_item">
+                                        <strong>1:2 até 1:10</strong>
+                                        <span>diluição sob medida</span>
+                                    </div>
+                                    <div class="metrica_item">
+                                        <strong>A partir de</strong>
+                                        <span>R$ 11,82 no frasco 1L</span>
+                                    </div>
+                                </div>
+
+                                <div class="banner_botoes">
+                                    <a href="produto/produto.html?categoria=secao-acidos" class="botao botao_claro">
+                                        <i class="bi bi-droplet-half"></i> Ver Linha Ácida
+                                    </a>
+                                    <a href="produto/detalhes.html?id=sanlimp-5l" class="botao_outline_claro">
+                                        Ver Sanlimp 5 L <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="banner_visual">
+                                <div class="banner_card_produto">
+                                    <span class="banner_selinho">Mais econômico • Galão 5 Litros</span>
+                                    <img src="assets/sanlimp_5l.png" alt="Sanlimp Galão 5 Litros">
+                                    <div class="banner_card_rodape">
+                                        <div>
+                                            <small>Para grandes áreas</small>
+                                            <strong>Sanlimp 5 L</strong>
+                                        </div>
+                                        <span class="banner_preco">R$ 57,40</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <div class="banner_grid">
+                            <div class="banner_conteudo">
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta_escura">Higiene &amp; Acabamento</li>
+                                    <li class="etiqueta etiqueta_vermelha">Nova Linha Pro</li>
+                                </ul>
+
+                                <h2 class="titulo_gigante">
+                                    <span>Brilho &amp;</span>
+                                    <span class="titulo_recuo">Proteção</span>
+                                    <span class="titulo_cinza_banner">Completa</span>
+                                </h2>
+
+                                <p class="banner_resumo">
+                                    De desengordurantes industriais e cloro ativo 5L até detergente pH neutro e cera líquida
+                                    autobrilho: tudo o que sua casa, comércio ou condomínio precisa em um só catálogo.
+                                </p>
+
+                                <div class="banner_metricas">
+                                    <div class="metrica_item">
+                                        <strong>99,9%</strong>
+                                        <span>eliminação de germes</span>
+                                    </div>
+                                    <div class="metrica_item">
+                                        <strong>pH Neutro</strong>
+                                        <span>seguro para porcelanato</span>
+                                    </div>
+                                    <div class="metrica_item">
+                                        <strong>Autobrilho</strong>
+                                        <span>dispensa enceradeira</span>
+                                    </div>
+                                </div>
+
+                                <div class="banner_botoes">
+                                    <a href="produto/detalhes.html?id=cera-autobrilho-1l" class="botao botao_claro">
+                                        <i class="bi bi-stars"></i> Ver Cera Autobrilho
+                                    </a>
+                                    <a href="produto/produto.html" class="botao_outline_claro">
+                                        Explorar Catálogo <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="banner_visual">
+                                <div class="banner_card_produto">
+                                    <span class="banner_selinho">Secagem em 30 min • Sem enceradeira</span>
+                                    <img src="assets/cera_autobrilho_1l.jpg" alt="Cera Líquida Autobrilho 1L">
+                                    <div class="banner_card_rodape">
+                                        <div>
+                                            <small>Acabamento</small>
+                                            <strong>Cera Autobrilho 1 L</strong>
+                                        </div>
+                                        <span class="banner_preco">R$ 26,90</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselInfoProdutos" data-bs-slide="prev" aria-label="Slide anterior">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselInfoProdutos" data-bs-slide="next" aria-label="Próximo slide">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Faixa informativa sobre os produtos -->
+        <section class="faixa_informacoes" id="sobre-produtos" aria-label="Informações técnicas da linha">
+            <article class="info_card">
+                <i class="bi bi-droplet-fill"></i>
+                <h3>Fórmulas Concentradas</h3>
+                <p>Diluição inteligente de até 1:30 para máxima economia na limpeza diária ou pesada.</p>
+            </article>
+            <article class="info_card">
+                <i class="bi bi-building-check"></i>
+                <h3>Casa &amp; Empresa</h3>
+                <p>Frascos de 1L e 2L para residências e galões econômicos de 5L para uso profissional.</p>
+            </article>
+            <article class="info_card">
+                <i class="bi bi-shield-check"></i>
+                <h3>Aplicação Segura</h3>
+                <p>Cada produto traz modo de uso, superfícies indicadas e cuidados claros na ficha técnica.</p>
+            </article>
+            <article class="info_card">
+                <i class="bi bi-tree-fill"></i>
+                <h3>Opções Biodegradáveis</h3>
+                <p>Linhas livres de ácidos agressivos para pedras naturais, bordas de piscina e porcelanatos.</p>
+            </article>
+        </section>
+
+        <!-- Navegação por Categorias -->
+        <section class="secao_categorias" aria-label="Categorias de produtos">
+            <div class="secao_cabecalho">
+                <div>
+                    <span class="etiqueta">Departamentos</span>
+                    <h2 class="titulo_secao">Navegue por <span class="titulo_cinza">categoria</span></h2>
+                </div>
+                <a href="produto/produto.html" class="botao_secundario">Ver catálogo completo</a>
+            </div>
+            <div class="categorias_grid" id="grid-categorias-home"></div>
+        </section>
+
+        <!-- Produtos em Destaque -->
+        <section class="secao_produtos_home" aria-label="Produtos em destaque">
+            <div class="secao_cabecalho">
+                <div>
+                    <span class="etiqueta">Mais procurados</span>
+                    <h2 class="titulo_secao">Nossos <span class="titulo_cinza">produtos</span></h2>
+                </div>
+                <a href="produto/produto.html" class="botao">
+                    Ver todos os 12 produtos <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="produtos_grid" id="lista-produtos"></div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p><strong>R&amp;C Products</strong> &copy; 2026. Todos os direitos reservados.</p>
+        <p>Projeto desenvolvido no curso de Front-End do SENAI Zerbini.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="js/produtos.js"></script>
+    <script src="js/loja.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
